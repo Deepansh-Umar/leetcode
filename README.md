@@ -371,5 +371,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [1527-patients-with-a-condition](https://github.com/Deepansh-Umar/leetcode/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/Deepansh-Umar/leetcode/tree/master/1667-fix-names-in-a-table) |
 <!---LeetCode Topics End-->
