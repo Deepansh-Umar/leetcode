@@ -1,21 +1,16 @@
 class Solution:
     def generateParenthesis(self, n: int) -> List[str]:
         res = []
-        stack = []
+        path = []
 
-        def addpar(op, cl):
-
-            if op==cl==n:
-                res.append(''.join(stack))
+        def backtrack(res,path,cl,ol,n):
+            if(ol+cl == 2*n):
+                res.append("".join(path))
                 return
-            if op<n:
-                stack.append('(')
-                addpar(op+1,cl)
-                stack.pop()
-            if cl < op:
-                stack.append(')')
-                addpar(op,cl+1)
-                stack.pop()
-            
-        addpar(0,0)
+            if(ol>cl):
+                backtrack(res,path+[')'],cl+1,ol,n)
+            if(ol<n):
+                backtrack(res,path+['('],cl,ol+1,n)
+
+        backtrack(res,path,0,0,n)
         return res
