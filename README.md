@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Deepansh-Umar/leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Deepansh-Umar/leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Deepansh-Umar/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Deepansh-Umar/leetcode/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Deepansh-Umar/leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Deepansh-Umar/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Deepansh-Umar/leetcode/tree/master/0136-single-number) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Deepansh-Umar/leetcode/tree/master/0016-3sum-closest) |
+| [0047-permutations-ii](https://github.com/Deepansh-Umar/leetcode/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Deepansh-Umar/leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Deepansh-Umar/leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Deepansh-Umar/leetcode/tree/master/0217-contains-duplicate) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Deepansh-Umar/leetcode/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/Deepansh-Umar/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Deepansh-Umar/leetcode/tree/master/0047-permutations-ii) |
 | [0401-binary-watch](https://github.com/Deepansh-Umar/leetcode/tree/master/0401-binary-watch) |
 ## Recursion
 |  |
