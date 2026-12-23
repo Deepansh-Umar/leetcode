@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Deepansh-Umar/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Deepansh-Umar/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Deepansh-Umar/leetcode/tree/master/0567-permutation-in-string) |
+| [0784-letter-case-permutation](https://github.com/Deepansh-Umar/leetcode/tree/master/0784-letter-case-permutation) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Deepansh-Umar/leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1927-sum-game](https://github.com/Deepansh-Umar/leetcode/tree/master/1927-sum-game) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Deepansh-Umar/leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Deepansh-Umar/leetcode/tree/master/0338-counting-bits) |
 | [0401-binary-watch](https://github.com/Deepansh-Umar/leetcode/tree/master/0401-binary-watch) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Deepansh-Umar/leetcode/tree/master/0693-binary-number-with-alternating-bits) |
+| [0784-letter-case-permutation](https://github.com/Deepansh-Umar/leetcode/tree/master/0784-letter-case-permutation) |
 | [1009-complement-of-base-10-integer](https://github.com/Deepansh-Umar/leetcode/tree/master/1009-complement-of-base-10-integer) |
 ## Simulation
 |  |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Deepansh-Umar/leetcode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Deepansh-Umar/leetcode/tree/master/0077-combinations) |
 | [0401-binary-watch](https://github.com/Deepansh-Umar/leetcode/tree/master/0401-binary-watch) |
+| [0784-letter-case-permutation](https://github.com/Deepansh-Umar/leetcode/tree/master/0784-letter-case-permutation) |
 ## Recursion
 |  |
 | ------- |
